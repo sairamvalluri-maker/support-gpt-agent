@@ -1,0 +1,26 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.venv/
+.env
+.env.*
+.venv*/
+dist/
+build/
+
+# Data/Artifacts
+data/**/*.parquet
+data/**/*.csv
+vectorstore/
+index.faiss
+docstore.json
+
+# Notebooks
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store

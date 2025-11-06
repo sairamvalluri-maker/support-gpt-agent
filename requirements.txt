@@ -1,0 +1,14 @@
+
+fastapi>=0.110.0
+uvicorn>=0.29.0
+pydantic>=2.6.0
+python-dotenv>=1.0.1
+sentence-transformers>=3.0.0
+faiss-cpu>=1.7.4
+numpy>=1.26.4
+scikit-learn>=1.4.0
+# Optional for evaluation; comment out if not needed right away
+# ragas>=0.1.9
+# datasets>=2.19.0
+# For OpenAI (optional)
+openai>=1.30.0
